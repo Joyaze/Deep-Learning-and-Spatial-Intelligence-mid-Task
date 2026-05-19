@@ -1,0 +1,9 @@
+﻿experiment,run_name,config,model,pretrained,epochs,backbone_lr,fc_lr,test_acc,test_acc_percent
+H1,H1_baseline,基线,resnet18,True,20,0.001,0.01,0.9480392156862745,94.8
+H2,H2_lr,学习率实验,resnet18,True,20,0.0005,0.005,0.9392156862745098,93.92
+H3,H3_lr,学习率实验,resnet18,True,20,0.0001,0.001,0.75,75.0
+H4,H4_lr,学习率实验,resnet18,True,20,0.005,0.05,0.961764705882353,96.18
+H5,H5_epoch,训练轮次实验,resnet18,True,40,0.001,0.01,0.9588235294117647,95.88
+H6,H6_nopretrain,无预训练,resnet18,False,20,0.001,0.01,0.4392156862745098,43.92
+H7,H7_resnet18_se,SE模块,resnet18_se,True,20,0.005,0.05,0.9656862745098039,96.57
+H8,H8_resnet18_cbam,CBAM模块,resnet18_cbam,True,20,0.005,0.05,0.9666666666666667,96.67

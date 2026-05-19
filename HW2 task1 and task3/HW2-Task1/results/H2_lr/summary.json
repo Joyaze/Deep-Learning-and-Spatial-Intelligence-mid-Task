@@ -1,0 +1,12 @@
+{
+    "run_name": "H2_lr",
+    "model": "resnet18",
+    "pretrained": true,
+    "best_epoch": 16,
+    "best_val_acc": 0.9470588235294117,
+    "test_loss": 0.26412628468345195,
+    "test_acc": 0.9392156862745098,
+    "best_model_path": "./results/H2_lr/best.pth",
+    "metrics_path": "./results/H2_lr/metrics.csv",
+    "config_path": "./results/H2_lr/config.json"
+}

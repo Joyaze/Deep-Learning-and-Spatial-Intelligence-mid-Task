@@ -1,0 +1,12 @@
+{
+    "run_name": "H5_epoch",
+    "model": "resnet18",
+    "pretrained": true,
+    "best_epoch": 38,
+    "best_val_acc": 0.9705882352941176,
+    "test_loss": 0.13911333218509075,
+    "test_acc": 0.9588235294117647,
+    "best_model_path": "./results/H5_epoch/best.pth",
+    "metrics_path": "./results/H5_epoch/metrics.csv",
+    "config_path": "./results/H5_epoch/config.json"
+}

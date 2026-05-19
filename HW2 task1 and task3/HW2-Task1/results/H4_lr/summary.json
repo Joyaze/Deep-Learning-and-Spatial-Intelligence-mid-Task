@@ -1,0 +1,12 @@
+{
+    "run_name": "H4_lr",
+    "model": "resnet18",
+    "pretrained": true,
+    "best_epoch": 12,
+    "best_val_acc": 0.9696078431372549,
+    "test_loss": 0.14391496596383113,
+    "test_acc": 0.961764705882353,
+    "best_model_path": "./results/H4_lr/best.pth",
+    "metrics_path": "./results/H4_lr/metrics.csv",
+    "config_path": "./results/H4_lr/config.json"
+}

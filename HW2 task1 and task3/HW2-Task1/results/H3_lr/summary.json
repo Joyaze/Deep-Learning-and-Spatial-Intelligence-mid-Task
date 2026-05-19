@@ -1,0 +1,12 @@
+{
+    "run_name": "H3_lr",
+    "model": "resnet18",
+    "pretrained": true,
+    "best_epoch": 17,
+    "best_val_acc": 0.765686274509804,
+    "test_loss": 1.1706053065318687,
+    "test_acc": 0.75,
+    "best_model_path": "./results/H3_lr/best.pth",
+    "metrics_path": "./results/H3_lr/metrics.csv",
+    "config_path": "./results/H3_lr/config.json"
+}

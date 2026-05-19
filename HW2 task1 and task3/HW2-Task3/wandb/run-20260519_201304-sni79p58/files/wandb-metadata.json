@@ -1,0 +1,40 @@
+{
+  "os": "Linux-5.4.0-182-generic-x86_64-with-glibc2.17",
+  "python": "CPython 3.8.10",
+  "startedAt": "2026-05-19T12:13:04.352108Z",
+  "args": [
+    "--loss_type",
+    "CombinedLoss"
+  ],
+  "program": "train.py",
+  "codePath": "train.py",
+  "codePathLocal": "train.py",
+  "email": "wjie93374@gmail.com",
+  "root": "/root/autodl-tmp/DL-Task3",
+  "host": "autodl-container-4fce119e52-f74b0112",
+  "executable": "/root/miniconda3/bin/python",
+  "cpu_count": 48,
+  "cpu_count_logical": 96,
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "32212254720",
+      "used": "2653999104"
+    }
+  },
+  "memory": {
+    "total": "403500965888"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce RTX 2080 Ti",
+      "memoryTotal": "11811160064",
+      "cudaCores": 4352,
+      "architecture": "Turing",
+      "uuid": "GPU-fe0830e3-e094-c0d8-cd3f-77d8d38c2c64"
+    }
+  ],
+  "cudaVersion": "13.0",
+  "writerId": "211wi8waz5zmjns3tvxd0mcm1m5jlr8t"
+}

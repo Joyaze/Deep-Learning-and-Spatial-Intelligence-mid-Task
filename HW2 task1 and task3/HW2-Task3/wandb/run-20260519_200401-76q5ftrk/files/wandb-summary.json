@@ -1,0 +1,1 @@
+{"_timestamp":1.779192693190507e+09,"val_pixel_acc":0.8031245974412328,"_wandb":{"runtime":448},"val_mIoU":0.5806651711463928,"_step":49,"train_loss":0.311864232023557,"_runtime":448,"epoch":50,"val_loss":0.33763599892457324}

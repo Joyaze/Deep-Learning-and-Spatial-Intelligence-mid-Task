@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "train.py", line 149, in <module>
+    main()
+  File "train.py", line 111, in main
+    train_loss = train_one_epoch(model, train_loader, criterion, optimizer, scaler, device)
+  File "train.py", line 40, in train_one_epoch
+    scaler.scale(loss).backward()
+  File "/root/miniconda3/lib/python3.8/site-packages/torch/cuda/amp/grad_scaler.py", line 170, in scale
+    return outputs * self._scale.to(device=outputs.device, non_blocking=True)
+RuntimeError: CUDA error: device-side assert triggered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1.
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.

@@ -1,0 +1,12 @@
+{
+    "run_name": "H7_resnet18_se",
+    "model": "resnet18_se",
+    "pretrained": true,
+    "best_epoch": 15,
+    "best_val_acc": 0.9696078431372549,
+    "test_loss": 0.12500886806085998,
+    "test_acc": 0.9656862745098039,
+    "best_model_path": "./results/H7_resnet18_se/best.pth",
+    "metrics_path": "./results/H7_resnet18_se/metrics.csv",
+    "config_path": "./results/H7_resnet18_se/config.json"
+}

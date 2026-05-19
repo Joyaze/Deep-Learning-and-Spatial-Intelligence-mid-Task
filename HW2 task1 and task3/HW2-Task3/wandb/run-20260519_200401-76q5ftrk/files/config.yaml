@@ -1,0 +1,67 @@
+_wandb:
+    value:
+        cli_version: 0.24.2
+        e:
+            mc0sa29znqqugr48gqjxrre82qi1990i:
+                args:
+                    - --loss_type
+                    - DiceLoss
+                codePath: train.py
+                codePathLocal: train.py
+                cpu_count: 48
+                cpu_count_logical: 96
+                cudaVersion: "13.0"
+                disk:
+                    /:
+                        total: "32212254720"
+                        used: "2653995008"
+                email: wjie93374@gmail.com
+                executable: /root/miniconda3/bin/python
+                gpu: NVIDIA GeForce RTX 2080 Ti
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Turing
+                      cudaCores: 4352
+                      memoryTotal: "11811160064"
+                      name: NVIDIA GeForce RTX 2080 Ti
+                      uuid: GPU-fe0830e3-e094-c0d8-cd3f-77d8d38c2c64
+                host: autodl-container-4fce119e52-f74b0112
+                memory:
+                    total: "403500965888"
+                os: Linux-5.4.0-182-generic-x86_64-with-glibc2.17
+                program: train.py
+                python: CPython 3.8.10
+                root: /root/autodl-tmp/DL-Task3
+                startedAt: "2026-05-19T12:04:01.541236Z"
+                writerId: mc0sa29znqqugr48gqjxrre82qi1990i
+        m: []
+        python_version: 3.8.10
+        t:
+            "1":
+                - 1
+                - 41
+            "2":
+                - 1
+                - 41
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.8.10
+            "5": 0.24.2
+            "12": 0.24.2
+            "13": linux-x86_64
+batch_size:
+    value: 12
+epochs:
+    value: 50
+image_size:
+    value:
+        - 256
+        - 256
+loss_type:
+    value: DiceLoss
+lr:
+    value: 0.001
+num_classes:
+    value: 8
